@@ -1,0 +1,12 @@
+# Versi pustaka sesuai keluaran notebook Tahap 2 ("Versi pustaka untuk requirements.txt").
+# Diuji dengan Python 3.12. Versi lain bisa menggeser angka hasil sedikit.
+pandas==3.0.6
+numpy==2.4.6
+scikit-learn==1.9.1
+matplotlib==3.10.9
+seaborn==0.13.2
+joblib==1.6.0
+
+# Hanya diperlukan untuk membuka/menjalankan berkas .ipynb
+notebook
+ipykernel
