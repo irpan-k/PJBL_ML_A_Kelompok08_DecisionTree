@@ -1,12 +1,14 @@
-# Versi pustaka sesuai keluaran notebook Tahap 2 ("Versi pustaka untuk requirements.txt").
-# Diuji dengan Python 3.12. Versi lain bisa menggeser angka hasil sedikit.
-pandas==3.0.6
-numpy==2.4.6
-scikit-learn==1.9.1
-matplotlib==3.10.9
-seaborn==0.13.2
-joblib==1.6.0
+# Versi dikunci mengikuti lingkungan saat model disimpan (keluaran Notebook Tahap 3:
+# scikit-learn 1.7.2 | pandas 2.3.3 | numpy 2.3.5). Model .joblib TIDAK boleh dimuat
+# dengan versi scikit-learn lain. Diuji dengan Python 3.12/3.13.
+scikit-learn==1.7.2
+pandas==2.3.3
+numpy==2.3.5
+joblib==1.5.2
+streamlit==1.68.0
 
-# Hanya diperlukan untuk membuka/menjalankan berkas .ipynb
-notebook
-ipykernel
+# Opsional, hanya untuk membuka/menjalankan notebook (.ipynb):
+# matplotlib==3.10.9
+# seaborn==0.13.2
+# notebook
+# ipykernel
