@@ -1,0 +1,4 @@
+model,f1_TL,recall_TL,precision_TL,roc_auc,accuracy
+Dummy (kelas mayoritas),0.000 ± 0.000,0.000 ± 0.000,0.000 ± 0.000,0.500 ± 0.000,0.846 ± 0.000
+Logistic Regression,0.486 ± 0.078,0.680 ± 0.112,0.379 ± 0.062,0.802 ± 0.056,0.778 ± 0.036
+Decision Tree,0.452 ± 0.075,0.610 ± 0.183,0.372 ± 0.055,0.744 ± 0.069,0.780 ± 0.030
