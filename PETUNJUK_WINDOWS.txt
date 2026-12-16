@@ -1,0 +1,19 @@
+PETUNJUK MENJALANKAN APLIKASI DI WINDOWS
+========================================
+1. Pasang Python 3.12 dari python.org (centang "Add Python to PATH").
+2. Ekstrak folder proyek, buka Command Prompt di folder tersebut
+   (ketik "cmd" pada address bar File Explorer lalu Enter).
+3. Jalankan satu per satu:
+
+   python -m venv .venv
+   .venv\Scripts\activate
+   pip install -r requirements.txt
+   streamlit run app.py
+
+4. Browser terbuka di http://localhost:8501.
+   Kali berikutnya cukup: .venv\Scripts\activate  lalu  streamlit run app.py
+
+PENTING: scikit-learn harus 1.7.2 (sudah dikunci di requirements.txt)
+karena model disimpan dengan versi tersebut.
+
+Jika streamlit tidak dikenali:  python -m streamlit run app.py
